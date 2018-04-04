@@ -21,6 +21,7 @@ To install these programs on your computer, ensure the following libraries are i
  * netcdf-cxx-devel (will pull in netcdf-cxx, netcdf-devel, and netcdf)
  * python-devel (needed by vardb)
  * log4cpp-devel (needed by vardb)
+ * xerces-c-devel (needed by vardb)
 
 ### Installation ###
 
