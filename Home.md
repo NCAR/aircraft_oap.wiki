@@ -14,15 +14,15 @@ The aircraft OAP utilities are written in C. They require netCDF library 3.0 or 
 
 The utilities build and run on any Unix/Linux operating system, including Mac OS X.
 
-### Installation ###
+### Dependencies ###
 
 To install these programs on your computer, ensure the following libraries are installed:
 
  * netcdf-cxx-devel (will pull in netcdf-cxx, netcdf-devel, and netcdf)
  * python-devel (needed by vardb)
- * log4cpp (needed by vardb)
+ * log4cpp-devel (needed by vardb)
 
-then:
+### Installation ###
 
  * git clone --recursive http://github.com/ncar/aircraft_oap
  * cd aircraft_oap
