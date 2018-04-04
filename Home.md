@@ -16,10 +16,14 @@ The utilities build and run on any Unix/Linux operating system, including Mac OS
 
 ### Installation ###
 
-To install these programs on your computer:
+To install these programs on your computer, ensure the following libraries are installed:
 
- * install netcdf-cxx-devel, if not already installed (will pull in netcdf-cxx, netcdf-devel, and netcdf)
- * install python-devel, if not already installed (needed by vardb)
+ * netcdf-cxx-devel (will pull in netcdf-cxx, netcdf-devel, and netcdf)
+ * python-devel (needed by vardb)
+ * log4cpp (needed by vardb)
+
+then:
+
  * git clone --recursive http://github.com/ncar/aircraft_oap
  * cd aircraft_oap
  * scons install
