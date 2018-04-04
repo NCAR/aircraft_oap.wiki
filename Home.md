@@ -22,6 +22,7 @@ To install these programs on your computer, ensure the following libraries are i
  * python-devel (needed by vardb)
  * log4cpp-devel (needed by vardb)
  * xerces-c-devel (needed by vardb)
+ * boost-devel (needed by vardb)
 
 ### Installation ###
 
