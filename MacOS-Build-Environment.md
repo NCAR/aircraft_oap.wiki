@@ -1,7 +1,7 @@
 ## Setting up a MacOS development environment
 
-This describes the steps necessary to configure MacOS for the development and building of EOL software. This
-procedure is valid for MacOS Sierra.
+This describes the steps necessary to configure MacOS for the development and building of RAF software. This
+procedure is valid for MacOS Sierra - Catalina and will work for ncplot, ncpp, and aircraft_oap.
  
 Brew is used to install most of the necessary tools. It installs everything in `/usr/local`. You can also install other items in `/usr/local`, but it's best not to overwrite or change files that brew is managing. The actual software distributions, libraries, etc. are stored in `/usr/local/Cellar`, and brew then creates links in `/usr/local/[bin,lib,Frameworks,opt]`. (The links seem to be arbitrarily duplicated in one or more directories; it's a mystery to me why this is done.) 
 
