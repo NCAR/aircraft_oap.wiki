@@ -25,7 +25,7 @@ If you do mess things up for brew, use `brew doctor` to diagnose the problem. It
   apparently you can create one of these without providing billing information.
 
 1. XQuartz
-   XQuartz allows old style X11 programs to display on MacOS.  Install from https://www.xquartz.org/
+  XQuartz allows old style X11 programs to display on MacOS.  Install from https://www.xquartz.org/
 
 1. Homebrew  
 
