@@ -43,7 +43,7 @@ If you do mess things up for brew, use `brew doctor` to diagnose the problem. It
     brew install openmotif
     ```
 
-1. Netcdf++ (Required for ncpp, not aircraft_oap)
+1. Netcdf++ (Required for ncpp, not aircraft_oap)  
   Be sure to get netcdf-cxx-4.2; not 4.2.1. It seems that the later doesn't install netcdf.hh.
 
     ```
