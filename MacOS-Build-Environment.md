@@ -41,6 +41,10 @@ If you do mess things up for brew, use `brew doctor` to diagnose the problem. It
     brew install netcdf
     brew install gsl
     brew install openmotif
+    brew install log4cpp
+    brew install xerces-c
+    brew install boost
+    brew install gmt  (Geo-Political Map for ncplot)
     ```
 
 1. Netcdf++ (Required for ncpp, not aircraft_oap)  
