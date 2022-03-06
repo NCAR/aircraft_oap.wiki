@@ -54,6 +54,7 @@ If you do mess things up for brew, use `brew doctor` to diagnose the problem. It
     wget http://www.unidata.ucar.edu/downloads/netcdf/ftp/netcdf-cxx-4.2.tar.gz
     tar -xvf netcdf-cxx-4.2.tar.gz
     cd netcdf-cxx-4.2
+    mv VERSION VERSION.save
     CPPFLAGS=-I/usr/local/include ./configure --prefix=/usr/local
     make install
     ```
