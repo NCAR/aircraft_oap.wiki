@@ -37,7 +37,8 @@ If you do mess things up for brew, use `brew doctor` to diagnose the problem. It
 1. Standard brew installs  
 
     ```
-    brew install scons  
+    brew install scons
+    brew install pkg-config
     brew install netcdf
     brew install gsl
     brew install openmotif
