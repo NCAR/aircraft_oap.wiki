@@ -39,23 +39,11 @@ If you do mess things up for brew, use `brew doctor` to diagnose the problem. It
     ```
     brew install scons
     brew install pkg-config
-    brew install netcdf
+    brew install netcdf netcdf-cxx
     brew install gsl
     brew install openmotif
     brew install log4cpp
     brew install xerces-c
     brew install boost
     brew install gmt  (Geo-Political Map for ncplot)
-    ```
-
-1. Netcdf++ (Required for ncpp, not aircraft_oap)  
-  Be sure to get netcdf-cxx-4.2; not 4.2.1. It seems that the later doesn't install netcdf.hh.
-
-    ```
-    wget http://www.unidata.ucar.edu/downloads/netcdf/ftp/netcdf-cxx-4.2.tar.gz
-    tar -xvf netcdf-cxx-4.2.tar.gz
-    cd netcdf-cxx-4.2
-    mv VERSION VERSION.save
-    CPPFLAGS=-I/usr/local/include ./configure --prefix=/usr/local
-    make install
     ```
