@@ -20,9 +20,11 @@ If you do mess things up for brew, use `brew doctor` to diagnose the problem. It
 ### Steps
 1. Make sure that your user account has admin privileges.  
 
-1. Xcode  
+1. Xcode - or Xcode command line tools
   Install Xcode from the Apple App store. You have to login with an iCloud ID, but 
-  apparently you can create one of these without providing billing information.
+  apparently you can create one of these without providing billing information.  After installing, run and accept license.
+
+  Easier, you can run 'xcode-select --install' on the terminal.
 
 1. XQuartz  
   XQuartz allows old style X11 programs to display on MacOS.  Install from https://www.xquartz.org/
@@ -34,16 +36,21 @@ If you do mess things up for brew, use `brew doctor` to diagnose the problem. It
     https://raw.githubusercontent.com/Homebrew/install/master/install)" 
     ```
 
-1. Standard brew installs  
+1. Standard brew installs
 
+    If there is a Brewfile in the directory, then:
+    ```
+    brew bundle
+    ```
+    Otherwise:
     ```
     brew install scons
-    brew install pkg-config
+    brew install pkgconf
     brew install netcdf netcdf-cxx
     brew install gsl
     brew install openmotif
     brew install log4cpp
     brew install xerces-c
     brew install boost
-    brew install gmt  (Geo-Political Map for ncplot)
+    brew install gmt  (Geo-Political Map for ncplot & aeros)
     ```
